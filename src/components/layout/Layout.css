@@ -1,0 +1,11 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.layout__main {
+  flex: 1;
+  margin-left: 260px;
+  background: var(--surface-primary);
+  min-height: 100vh;
+}

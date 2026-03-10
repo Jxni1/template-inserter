@@ -1,0 +1,79 @@
+.code-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.code-editor__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.code-editor__label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.code-editor__language {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  background: var(--surface-hover);
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.05em;
+}
+
+.code-editor__textarea {
+  padding: 1rem;
+  font-size: 0.875rem;
+  font-family: 'Fira Code', 'Consolas', 'Monaco', monospace;
+  line-height: 1.5;
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  background: var(--surface-code);
+  color: var(--text-code);
+  resize: vertical;
+  min-height: 120px;
+  transition: all 0.2s ease;
+}
+
+.code-editor__textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.code-editor__textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-alpha);
+}
+
+.code-editor--error .code-editor__textarea {
+  border-color: var(--color-danger);
+}
+
+.code-editor__error {
+  font-size: 0.8125rem;
+  color: var(--color-danger);
+}
+
+/* Scrollbar styling */
+.code-editor__textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.code-editor__textarea::-webkit-scrollbar-track {
+  background: var(--surface-secondary);
+  border-radius: 4px;
+}
+
+.code-editor__textarea::-webkit-scrollbar-thumb {
+  background: var(--border-secondary);
+  border-radius: 4px;
+}
+
+.code-editor__textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
